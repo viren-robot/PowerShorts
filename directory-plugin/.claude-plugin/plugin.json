@@ -1,0 +1,12 @@
+{
+  "name": "hook-first-shorts",
+  "version": "1.0.0",
+  "description": "Plans and makes faceless 2D YouTube Shorts with the exciting part in the first 3 seconds and a planned camera move for every scene.",
+  "author": {
+    "name": "Viren N"
+  },
+  "homepage": "https://github.com/viren-robot/PowerShorts",
+  "repository": "https://github.com/viren-robot/PowerShorts",
+  "license": "MIT",
+  "keywords": ["youtube-shorts", "2d-animation", "faceless-video", "vertical-video", "captions"]
+}
