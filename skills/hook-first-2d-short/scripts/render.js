@@ -1,0 +1,4 @@
+// node render.js <from 0-1> <to 0-1> <out.mp4>   (run in the project folder)
+const path=require('path');process.env.KIT=path.join(__dirname,'kit.js');const {frame,D}=require(process.cwd()+'/scenes.js');const {spawn}=require('child_process');const [,,a,b,o]=process.argv;const n=Math.round(D*30);
+const A=+a*n|0,B=+b*n|0,f=spawn('ffmpeg',['-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgba','-s','1080x1920','-r','30','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','17','-preset','veryfast','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',o],{stdio:['pipe','inherit','inherit']});
+(async()=>{for(let i=A;i<B;i++){const d=Buffer.from(frame(i/30).data());if(!f.stdin.write(d))await new Promise(r=>f.stdin.once('drain',r))}f.stdin.end();f.on('close',c=>process.exit(c))})();

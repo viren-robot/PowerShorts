@@ -14,9 +14,20 @@ You give it a topic, or no topic at all. It gives you an MP4 that is ready to up
 
 ## Install
 
-1. Download `hook-first-2d-short.skill`.
-2. In Claude, save it from its file card, or upload it where you manage your skills. Some accounts don't allow this.
+### In the Claude app
+
+1. Download [`hook-first-2d-short.skill`](hook-first-2d-short.skill).
+2. In Claude, upload it where you manage your skills. Some accounts don't allow this.
 3. Start a new chat and ask for a Short.
+
+### In Claude Code
+
+```
+/plugin marketplace add viren-robot/PowerShorts
+/plugin install hook-first-2d-short@powershorts
+```
+
+Use one way or the other, not both, or the skill may show up twice.
 
 ## How to use it
 
@@ -52,6 +63,8 @@ It also checks facts online, and makes the last line lead back into the first so
 
 ## What's inside
 
+These are in `skills/hook-first-2d-short/`:
+
 | File or folder | What it does |
 |---|---|
 | `SKILL.md` | The instructions Claude follows |
@@ -71,7 +84,7 @@ You don't need this if you use the skill in Claude. It is for running the code o
 
 You need Node.js, Python 3, ffmpeg and an internet connection. The first setup downloads about 350 MB for the voice.
 
-The `.skill` file is a zip file. Unzip it, open a terminal in the unzipped `hook-first-2d-short` folder, and run:
+Download this repo, open a terminal in `skills/hook-first-2d-short`, and run:
 
 ```bash
 S="$PWD/scripts"
@@ -109,3 +122,7 @@ python3 "$S/voice.py" --audio my_voice.mp3
 - Play every video once with sound before you post it. Claude can't listen to the audio.
 - Every topic gets new drawings, so some videos may look better than others. Ask for changes to any scene.
 - It makes 2D videos only, not blocky 3D story videos.
+
+## License
+
+The code is under the [MIT License](LICENSE). The caption font, Lilita One, has its own license: see `skills/hook-first-2d-short/assets/Lilita-LICENSE.txt`.

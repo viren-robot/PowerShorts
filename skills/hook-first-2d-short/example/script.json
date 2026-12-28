@@ -1,0 +1,18 @@
+[
+{"id": "hook", "text": "You just threw water on a burning pan.", "gap": 0.32},
+{"id": "ceil", "text": "And now, there's a fireball on your ceiling.", "gap": 0.25},
+{"id": "rew", "text": "Rewind one second.", "gap": 0.3},
+{"id": "temp", "text": "Water boils at a hundred degrees.", "gap": 0.12},
+{"id": "temp", "text": "That oil is past three hundred.", "gap": 0.22},
+{"id": "sink", "text": "Water is heavier than oil, so it dives straight to the bottom.", "gap": 0.15},
+{"id": "steam", "text": "Then it flashes into steam, and swells seventeen hundred times.", "gap": 0.2},
+{"id": "hurl", "text": "Now burning oil is flying at your face,", "gap": 0.04},
+{"id": "hurl2", "text": "your arms,", "gap": 0.04},
+{"id": "hurl3", "text": "your curtains.", "gap": 0.3},
+{"id": "knob", "text": "So do this instead. Heat off.", "gap": 0.2},
+{"id": "lid", "text": "Slide a metal lid over the pan.", "gap": 0.2},
+{"id": "air", "text": "No air. No fire.", "gap": 0.3},
+{"id": "back", "text": "And leave it there. Lift it too soon, and it comes back.", "gap": 0.25},
+{"id": "out", "text": "If it's already spreading, get out, and call the fire service.", "gap": 0.25},
+{"id": "loop", "text": "Because one second of panic, and...", "gap": 0.05}
+]

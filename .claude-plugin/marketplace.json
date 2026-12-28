@@ -1,0 +1,14 @@
+{
+  "name": "powershorts",
+  "description": "Skills for making YouTube Shorts with Claude.",
+  "owner": {
+    "name": "Viren N"
+  },
+  "plugins": [
+    {
+      "name": "hook-first-2d-short",
+      "source": "./",
+      "description": "Makes faceless 2D YouTube Shorts with the exciting part in the first 3 seconds."
+    }
+  ]
+}
