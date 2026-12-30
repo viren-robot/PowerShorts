@@ -1,24 +1,26 @@
 ---
 name: hook-first-shorts
-description: Plan and make a faceless 2D YouTube Short (9:16) with the exciting part in the first 3 seconds. Use for "make a short", "2D short", "faceless video" or "plan a short".
+description: Write the script and shot plan for a 2D YouTube Short (9:16) with the exciting part in the first 3 seconds. Use for "plan a short", "write a Short script", "storyboard a short" or "fix my hook". Text only; it does not make video, images or audio.
 ---
 
 # Hook-first Shorts
 
-Make a vertical 2D cartoon video with a voice, captions, sound effects and music. The person doesn't need to repeat the rules below. If they give a topic, use it. If they give none, pick one and start.
+Write a script and shot plan that the person can film, draw or animate themselves. If they give a topic, use it. If they give none, pick one and start.
 
-## The rules every video follows
+This skill produces text only. It does not cover making video, images, voices, music or sound effects.
+
+## The rules every plan follows
 
 1. **The exciting part comes first.** The first frame is already mid-action, and the biggest moment lands before 3 seconds (aim for 1 to 1.5). No intro, title card or greeting, because viewers decide to swipe in that time.
 2. **The first line puts the viewer inside the scene.** It says what is happening right now, where they are: "You just threw water on a burning pan."
 3. **The first line is about "you".** Start it with "You" or "Your". Not "Did you know", not "Imagine", not "People".
-4. **Nothing on screen sits still.** In every frame the camera, the subject and the background all move, even slightly. Captions bounce too.
-5. **Every scene has a planned camera move**, chosen before drawing, that fits the action. Neighbouring scenes use different moves.
+4. **Nothing on screen sits still.** In every scene the camera, the subject and the background all move, even slightly.
+5. **Every scene has a planned camera move** that fits the action. Neighbouring scenes use different moves.
 6. **The topic comes from one of these three**, and the strongest ideas mix two or three:
    - Your house: a hidden danger or surprise at home
    - Your body: something it does, or what happens to it
    - A mistake everybody makes: the wrong thing people do without thinking
-7. **Faceless.** Show hands, arms, objects and cutaways. Any person has no facial features.
+7. **Faceless.** Plan for hands, arms, objects and cutaways, not faces.
 
 ## Steps
 
@@ -35,40 +37,34 @@ Write 80 to 120 words, for 30 to 40 seconds, in short spoken sentences. This ord
 5. "Do this instead"
 6. A last line that runs back into the first, so the video loops
 
-### 3. Camera plan
+### 3. Shot plan
 Make a table: time, line, what we see, camera move, what else is moving. Moves to choose from: push in, crash zoom, pull back, blast backwards, tilt up or down, whip pan, track sideways with an object, follow a falling thing, ride up a scale, roll with a turning thing, dive through a window, shake on a hit.
 
-Show the topic and plan in a short message, then keep going.
+Read `references/example-short.md` for a complete script and shot plan at the level of finish to match.
 
-Read `references/example-short.md` for a complete script and camera plan at the level of finish to match.
+Below the table, add notes for whoever makes the video:
 
-### 4. Build
-Use the drawing, voice and video tools available in this session. If there is no way to make a video file here, say so, and deliver the script, the camera plan and a detailed description of each scene for the person's own video tool.
+- **Look:** flat shapes, a dark background and one bright colour for the danger. Original designs only, with no known characters or logos.
+- **Captions:** 1 to 3 words at a time, about three quarters of the way down.
+- **Safe area:** on a 1080 by 1920 frame, keep important things between 250 and 1300 pixels from the top, clear of captions and YouTube's buttons.
+- **Sound moments:** list the cuts and hits where a sound would help, and where silence works better.
 
-- **Size:** 1080 by 1920 at 30 frames per second.
-- **Voice first.** Make or receive the voice, find when each word is spoken, then time the scenes and captions to those words. If the person gives a recording, use it.
-- **Look:** bold flat shapes with 2 or 3 tones per object, and dark rich backgrounds against one bright colour for the danger. Use original designs only, with no known characters or logos.
-- **Motion:** work out every position from the current time, so any frame can be drawn on its own. Give the camera a small hand-held drift that never stops. Ease moves in and out, and add a short shake on hits.
-- **Fire, smoke and explosions:** draw many overlapping circles that rise and shrink, in layers from dark outside to pale yellow inside.
-- **Captions:** 1 to 3 big words at a time, with the spoken word in yellow. Place them about three quarters of the way down.
-- **Safe area:** keep important things between 250 and 1300 pixels from the top, clear of the captions and YouTube's buttons.
-- **Sound:** give every cut and hit a sound. Drop the music out for a rewind or shock, and lighten it for "do this instead". Aim for a loudness near -14 LUFS.
-
-Draw a few test frames at the busiest moments and look at them before rendering the whole video.
-
-### 5. Check
+### 4. Check
 - The biggest moment is before 3 seconds.
-- No moment is frozen.
-- Nothing important is cut off, hidden by captions or hard to recognise.
-- The last frame leads into the first.
+- The first line starts with "You" or "Your".
+- No two neighbouring scenes use the same camera move.
+- The word count fits 30 to 40 seconds.
+- The last line leads into the first.
 
 Fix problems before sending.
 
-### 6. Deliver
-Send the video, then give in the reply, without being asked:
+### 5. Deliver
+Give, in the reply:
 
-- the camera plan as a small table
+- the script on its own, ready to read aloud
+- the shot plan and notes
 - a title, 2 other title options, a description, tags and a pinned comment
 - the sources for the facts
 
-Say whether the voice is computer-made, and ask the person to play the video once with sound before posting.
+## If the person has a script already
+Say which rules it breaks, then rewrite only the lines that need it. Keep their topic and voice.
